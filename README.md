@@ -8,12 +8,12 @@
 
 ## Lab Submissions
 
-This repository contains my individual laboratory work for the Server Operating System course.
+This repository contains my individual lab submissions and resubmissions for the Server Operating System course.
 
 | Lab | Topic | Status | File |
 |---|---|---|---|
 | 11 | Reading and Reasoning About Cron | First Submission | [View PDF](./Lab11_cron_6705142034.pdf) |
-| 12 | systemd | **Resubmission** | [View PDF](./lab12_server_os_exercises.pdf) |
+| 12 | Exploring systemd Services | **Resubmission** | [View PDF](./6705142034_lab12_server_os_exercises.pdf) |
 | 13 | Firewall and Server Security | First Submission | [View PDF](./Lab_13_submission_6705142034.pdf) |
 
 ## Notes
